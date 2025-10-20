@@ -40,14 +40,14 @@ const Contact = () => {
       <div className="container-fluid px-0 wow fadeInUp " data-wow-delay="0.5s">
         <iframe
             className="w-100 h-100"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d915.3575719079157!2d-53.37031243036755!3d-23.408818767958316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x948d20600fd38b1f%3A0xcf4b5b0bbc3e4984!2sUmu%20Solar!5e0!3m2!1spt-BR!2sbr!4v1747153822126!5m2!1spt-BR!2sbr"
+            src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d1830.7059763149648!2d-53.3692301!3d-23.4094815!3m2!1i1024!2i768!4f13.1!2m1!1smafra%20ivat%C3%A9!5e0!3m2!1spt-BR!2sbr!4v1760973616334!5m2!1spt-BR!2sbr"
             frameBorder="0"
             style={{ minHeight: '500px', border: 0 }}
             allowFullScreen=""
             aria-hidden="false"
             tabIndex="0"
         ></iframe>
-        </div>
+      </div>
     </div>
   );
 };

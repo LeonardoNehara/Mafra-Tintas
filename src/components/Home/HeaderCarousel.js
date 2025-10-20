@@ -25,7 +25,7 @@ const HeaderCarousel = () => {
                         <img className="w-100" src={img1} alt="Slide 1" />
                         <div className="carousel-caption">
                             <h1 className="display-1 text-uppercase text-white mb-4 animated zoomIn">Transformamos ambientes.</h1>
-                            <a href="#" className="btn btn-primary py-3 px-4">Ver mais</a>
+                            <a href="/contact" className="btn btn-primary py-3 px-4">Ver mais</a>
                         </div>
                     </div>
                     <div className="carousel-item">

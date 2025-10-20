@@ -24,7 +24,7 @@ const Footer = () => {
                             <div className="d-flex pt-3">
                                 <a
                                     className="btn btn-square btn-light me-2"
-                                    href="https://www.instagram.com/tintasmafra/"
+                                    href="https://www.instagram.com/tintasmafraivate/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                 >
@@ -34,9 +34,9 @@ const Footer = () => {
                         </div>
                         <div className="col-lg-3 col-md-6">
                             <h5 className="text-uppercase text-light mb-4">Links rápidos</h5>
-                            <a className="btn btn-link" href="">Sobre</a>
-                            <a className="btn btn-link" href="">Contato</a>
-                            <a className="btn btn-link" href="">Produtos</a>
+                            <a className="btn btn-link" href="/">Inicio</a>
+                            <a className="btn btn-link" href="/about">Sobre</a>
+                            <a className="btn btn-link" href="/contact">Contato</a>
                         </div>
                         <div className="col-lg-3 col-md-6">
                             <h5 className="text-uppercase text-light mb-4">Horário de Funcionamento</h5>
@@ -57,7 +57,7 @@ const Footer = () => {
                 <div className="container">
                     <div className="row">
                         <div className="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                            &copy; <a className="fw-semi-bold" href="#">Mafra Tintas</a>, All Right Reserved.
+                            &copy; <a className="fw-semi-bold" href="/">Mafra Tintas</a>, All Right Reserved.
                         </div>
                         <div className="col-md-6 text-center text-md-end">
                             Desenvolvido por <a className="fw-semi-bold" href="https://leonardonehara.com/" target="_blank" rel="noopener noreferrer">Leonardo Nehara</a>
