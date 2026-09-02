@@ -2,7 +2,7 @@ import React from 'react';
 
 const Contact = () => {
   return (
-    <div className="pt-2 ">
+    <div className="pt-2">
       <div className="container-fluid appoinment py-5 wow fadeIn" data-wow-delay="0.1s">
         <div className="container pt-5">
           <div className="row gy-5 gx-0">
@@ -37,17 +37,16 @@ const Contact = () => {
         </div>
       </div>
 
-      <div className="container-fluid px-0 wow fadeInUp " data-wow-delay="0.5s">
-        <iframe
-            className="w-100 h-100"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d915.3575719079157!2d-53.37031243036755!3d-23.408818767958316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x948d20600fd38b1f%3A0xcf4b5b0bbc3e4984!2sUmu%20Solar!5e0!3m2!1spt-BR!2sbr!4v1747153822126!5m2!1spt-BR!2sbr"
-            frameBorder="0"
-            style={{ minHeight: '500px', border: 0 }}
-            allowFullScreen=""
-            aria-hidden="false"
-            tabIndex="0"
-        ></iframe>
-        </div>
+      <iframe
+        title="Localização Mafra Tintas"
+        className="w-100"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3661.4298136664606!2d-53.3696733!3d-23.408835899999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x948d21007b22030d%3A0xfd3bb69902a5f382!2sMafra%20Tintas!5e0!3m2!1spt-BR!2sbr!4v1788353693322!5m2!1spt-BR!2sbr"
+        frameBorder="0"
+        style={{ minHeight: '500px', border: 0, display: 'block' }}
+        allowFullScreen=""
+        aria-hidden="false"
+        tabIndex="0"
+      ></iframe>
     </div>
   );
 };

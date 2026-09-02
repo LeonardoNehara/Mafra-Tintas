@@ -1,6 +1,7 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'animate.css/animate.min.css';
 import 'owl.carousel/dist/assets/owl.carousel.css';
+import { Link } from 'react-router-dom';
 import logo from '../assets/images/mafratintas.ico';
 
 function Topbar() {
@@ -8,14 +9,14 @@ function Topbar() {
     <div className="container-fluid bg-primary text-white d-none d-lg-flex wow fadeIn" data-wow-delay="0.1s">
       <div className="container py-3">
         <div className="d-flex align-items-center">
-          <a href="/">
+          <Link to="/" className="text-decoration-none d-flex align-items-center">
           <img
             src={logo}
             alt="Logo Mafra Tintas"
             style={{ height: '40px', marginRight: '10px' }}
           />
             <span className="text-white fw-bold m-0">MAFRA TINTAS</span>
-          </a>
+          </Link>
           <div className="ms-auto d-flex align-items-center">
             <small className="ms-4"><i className="fa fa-map-marker-alt me-3"></i>Rua Maringá, 2200, Ivaté - PR</small>
             <small className="ms-4"><i className="fa fa-envelope me-3"></i>mafratintas01@gmail.com</small>
